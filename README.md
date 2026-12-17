@@ -2,6 +2,8 @@
 
 Kernel-level **counting semaphore** synchronization subsystem implemented in **C** inside the **MIT xv6-riscv** operating system kernel, complete with RISC-V system call wrappers and a multi-process user-space concurrency test (`user/sem_test.c`).
 
+![xv6-riscv Semaphore Architecture and Execution Trace](assets/xv6_semaphore_architecture.png)
+
 ## Implemented Kernel & User-Space Extensions
 
 - **Kernel Semaphore Table (`kernel/sem.c`, `kernel/param.h`, `kernel/defs.h`, `kernel/main.c`):**
